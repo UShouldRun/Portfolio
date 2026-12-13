@@ -55,6 +55,94 @@
 
           <div class="card reveal">
             <div class="card-header">
+              <div class="card-title">Two-Layer eBPF Firewall</div>
+              <a 
+                href="https://github.com/UShouldRun/ebpf-netsec"
+                target="_blank" rel="noopener" class="card-link" aria-label="View on GitHub"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+
+            <p class="card-desc">
+              Linux firewall with an XDP packet layer (LPM-trie CIDR rules, per-source GCRA rate limiting) and
+              cgroup/socket workload policies, driven by a libbpf/CO-RE controller with runtime map updates and
+              tamper auditing. Drops 2.51 Mpps per core, 1.25–1.31× nftables, at half its CPU (8.3% vs. 16.3%) under flood.
+            </p>
+
+            <div class="tags">
+              <span class="tag">C</span>
+              <span class="tag">eBPF</span>
+              <span class="tag">XDP</span>
+              <span class="tag">libbpf</span>
+              <span class="tag">Linux</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="card-title">Wa-Tor: Parallel Ecosystem Simulation</div>
+              <a 
+                href="https://github.com/UShouldRun/WATOR"
+                target="_blank" rel="noopener" class="card-link" aria-label="View on GitHub"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+
+            <p class="card-desc">
+              Multi-threaded predator-prey simulation on a Morton-ordered tiled grid, with quadtrees to skip empty blocks,
+              atomic cell claims, neighbour-only synchronisation and load-based zone rebalancing.
+              6.6× speedup on 8 threads; parallel I/O cut load/store time 10× (1.86 s → 0.18 s on 16 threads).
+            </p>
+
+            <div class="tags">
+              <span class="tag">C</span>
+              <span class="tag">pthreads</span>
+              <span class="tag">Parallelism</span>
+              <span class="tag">Atomics</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
+              <div class="card-title">Armin: Terminal Coding Assistant</div>
+              <a 
+                href="https://github.com/UShouldRun/Armin"
+                target="_blank" rel="noopener" class="card-link" aria-label="View on GitHub"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                  <polyline points="15 3 21 3 21 9"/>
+                  <line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+              </a>
+            </div>
+
+            <p class="card-desc">
+              Dependency-free coding assistant backed by llama.cpp that reads, searches and edits codebases and runs builds
+              and tests through a sandboxed tool layer (path jail, allowlists, approvals). Served as a REPL, web UI,
+              MCP server and LSP server, with a Neovim integration.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Go</span>
+              <span class="tag">llama.cpp</span>
+              <span class="tag">MCP</span>
+              <span class="tag">LSP</span>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-header">
               <div class="card-title">Lightweight Cloud Job Platform</div>
               <a 
                 href="https://github.com/johnpierrre/CloudComputing"
@@ -268,34 +356,6 @@
 
           <div class="card reveal">
             <div class="card-header">
-              <div class="card-title">Autonomous Driving: DQN vs PPO</div>
-              <a 
-                href="https://github.com/UShouldRun/Autonomous-Driving"
-                target="_blank" rel="noopener" class="card-link" aria-label="View on GitHub"
-              >
-                <svg viewBox="0 0 24 24">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/>
-                  <line x1="10" y1="14" x2="21" y2="3"/>
-                </svg>
-              </a>
-            </div>
-
-            <p class="card-desc">
-              Trained DQN and PPO agents for lane-following and obstacle avoidance in Webots using a custom multi-branch CNN
-              (LaneCNN) fusing Camera and LiDAR inputs. PPO achieved 60% success on unseen tracks vs. 0% for DQN.
-            </p>
-
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">PyTorch</span>
-              <span class="tag">RL</span>
-              <span class="tag">Webots</span>
-            </div>
-          </div>
-
-          <div class="card reveal">
-            <div class="card-header">
               <div class="card-title">UrbanSound8K Audio Classification</div>
               <a 
                 href="https://github.com/UShouldRun/UrbanSound8K-DeepLearning-Classification"
@@ -415,7 +475,7 @@
 
             <p class="card-desc">
               Full-stack platform for a student musical group of ~66 active members. Manages events, members,
-              instruments and financial data. Self-hosted with Cloudflare Tunnel, JWT auth and a team of 8 contributors.
+              instruments and financial data. Self-hosted with Cloudflare Tunnel, JWT auth, built with a team of student contributors.
             </p>
 
             <div class="tags">
